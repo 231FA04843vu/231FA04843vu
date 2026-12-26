@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Alla Vamsikrishna 👋
 
-<!--
-**231FA04843vu/231FA04843vu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year BTech Computer Science student at Vignan's Foundation for Science, Technology and Research (VFSTR), graduating May 2027. I build full-stack web applications with the MERN stack.
 
-Here are some ideas to get you started:
+## Skills
+- Languages: Python, JavaScript, HTML, CSS
+- Frontend: React
+- Backend: Node.js, Express, REST APIs
+- Databases: MongoDB, Firebase Realtime Database
+- Tools: Git, GitHub, VS Code, Postman
+- Certification: AWS Certified Developer – Associate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **TomoX** — Full-stack e-commerce website built with React, Node.js, Express and MongoDB.
+- **Attendance Management System** — Responsive attendance application using HTML, CSS, JavaScript and Firebase for real-time attendance data management.
+
+## Connect
+- LinkedIn: https://linkedin.com/in/alla-vamsikrishna-0057692b6
+- Email: allavamsikrishna33@gmail.com
